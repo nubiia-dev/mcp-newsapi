@@ -3,7 +3,7 @@
 [![CI](https://github.com/nubiia-dev/mcp-newsapi/actions/workflows/ci.yml/badge.svg)](https://github.com/nubiia-dev/mcp-newsapi/actions/workflows/ci.yml)
 [![npm version](https://badge.fury.io/js/%40nubiia%2Fmcp-newsapi.svg)](https://www.npmjs.com/package/@nubiia/mcp-newsapi)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es)
+[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-newsapi#newsapi)
 
 A Model Context Protocol (MCP) server for [NewsAPI.ai](https://newsapi.ai) (the
 [Event Registry](https://eventregistry.org) news intelligence API). It lets AI assistants
@@ -11,9 +11,9 @@ like Claude search news articles and **events** (clusters of articles about the 
 happening), resolve names to entity URIs, see what is trending, and keep an eye on the
 account's token budget.
 
-> Built and maintained by **[Nubiia](https://nubiia.es)** — automatización e
+> Built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-newsapi#newsapi)** — automatización e
 > integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así
-> para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es)**.
+> para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-newsapi#newsapi)**.
 
 ## ⚠️ NewsAPI.ai is metered in tokens
 
