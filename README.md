@@ -15,6 +15,15 @@ account's token budget.
 > integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así
 > para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-newsapi#newsapi)**.
 
+## Try it on Glama
+
+[![nubiia-dev/mcp-newsapi MCP server](https://glama.ai/mcp/servers/nubiia-dev/mcp-newsapi/badges/score.svg)](https://glama.ai/mcp/servers/nubiia-dev/mcp-newsapi)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/nubiia-dev/mcp-newsapi). From the listing you can:
+
+- browse its tools and check its quality score
+- test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it
+
 ## ⚠️ NewsAPI.ai is metered in tokens
 
 Every search spends **tokens** from your plan, and a free plan has a small budget. This
